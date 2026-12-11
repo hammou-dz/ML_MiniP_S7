@@ -1,0 +1,5 @@
+metric,level,n_blocks,n_models,chi2,p_value,note
+f1_macro,repetition,3,9,23.555555555555557,0.0027196117404010953,3 blocks: low power
+f1_macro,fold,30,9,233.0752688172044,6.619464576024679e-46,fold blocks are not independent; repetition level is the main analysis
+balanced_accuracy,repetition,3,9,23.37777777777778,0.0029116176626225207,3 blocks: low power
+balanced_accuracy,fold,30,9,227.94567062818334,8.053045147022217e-45,fold blocks are not independent; repetition level is the main analysis

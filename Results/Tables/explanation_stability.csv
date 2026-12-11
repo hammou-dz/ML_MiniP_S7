@@ -1,0 +1,36 @@
+model_id,method,level,n_pairs,spearman_mean,spearman_min,top3_overlap,top5_overlap,top10_overlap,jaccard_top10,stable_rho_gt_0.8,stable_top10_gt_70pct
+lightgbm_tuned,gain,between folds (same repetition),135,0.971417432470064,0.918796992481203,1.0,1.0,0.9096296296296296,0.8390572390572392,True,True
+lightgbm_tuned,gain,between repetitions,3,0.9869674185463658,0.9819548872180449,1.0,1.0,0.9333333333333332,0.8787878787878789,True,True
+lightgbm_tuned,permutation,between folds (same repetition),135,0.8823383555439389,0.2688925981460109,1.0,0.9229629629629629,0.9259259259259258,0.8730208063541397,True,True
+lightgbm_tuned,permutation,between repetitions,3,0.5931660836402938,0.4727011494252874,1.0,0.8000000000000002,0.8000000000000002,0.6666666666666666,False,True
+lightgbm_tuned,shap,between folds (same repetition),135,0.9434586466165413,0.8917293233082706,1.0,1.0,0.9807407407407408,0.964983164983165,True,True
+lightgbm_tuned,shap,between repetitions,3,0.9919799498746866,0.9864661654135337,1.0,1.0,1.0,1.0,True,True
+logreg,permutation,between folds (same repetition),135,0.6807574491785016,0.3924812030075188,1.0,0.9762962962962963,0.7288888888888889,0.5794205794205795,False,True
+logreg,permutation,between repetitions,3,0.8847117794486214,0.863157894736842,1.0,1.0,0.8333333333333334,0.7171717171717171,True,True
+xgboost_tuned,gain,between folds (same repetition),135,0.9240657198551935,0.8481203007518796,1.0,1.0,0.8755555555555555,0.783838383838384,True,True
+xgboost_tuned,gain,between repetitions,3,0.9849624060150374,0.9804511278195487,1.0,1.0,1.0,1.0,True,True
+xgboost_tuned,permutation,between folds (same repetition),135,0.9136146521011063,0.18836269889533475,1.0,0.8918518518518518,0.9274074074074073,0.8926997476017086,True,True
+xgboost_tuned,permutation,between repetitions,3,0.852964589375023,0.7843884348401624,1.0,1.0,0.8666666666666667,0.7676767676767677,True,True
+xgboost_tuned,shap,between folds (same repetition),135,0.9410080757449177,0.8421052631578947,1.0,1.0,0.8859259259259259,0.8000000000000002,True,True
+xgboost_tuned,shap,between repetitions,3,0.9969924812030074,0.9969924812030074,1.0,1.0,1.0,1.0,True,True
+lightgbm_tuned | gain,lightgbm_tuned | permutation,between models/methods,1,0.32161897051440086,0.32161897051440086,1.0,0.6,0.6,0.42857142857142855,False,False
+lightgbm_tuned | gain,lightgbm_tuned | shap,between models/methods,1,0.8586466165413533,0.8586466165413533,1.0,1.0,0.9,0.8181818181818182,True,True
+lightgbm_tuned | gain,logreg | permutation,between models/methods,1,0.6466165413533834,0.6466165413533834,1.0,0.8,0.8,0.6666666666666666,False,True
+lightgbm_tuned | gain,xgboost_tuned | gain,between models/methods,1,0.9218045112781955,0.9218045112781955,1.0,1.0,0.9,0.8181818181818182,True,True
+lightgbm_tuned | gain,xgboost_tuned | permutation,between models/methods,1,0.5346603052938843,0.5346603052938843,1.0,1.0,0.7,0.5384615384615384,False,False
+lightgbm_tuned | gain,xgboost_tuned | shap,between models/methods,1,0.9428571428571428,0.9428571428571428,1.0,1.0,0.9,0.8181818181818182,True,True
+lightgbm_tuned | permutation,lightgbm_tuned | shap,between models/methods,1,0.3295017884191656,0.3295017884191656,1.0,0.6,0.5,0.3333333333333333,False,False
+lightgbm_tuned | permutation,logreg | permutation,between models/methods,1,0.46193312921921303,0.46193312921921303,1.0,0.6,0.6,0.42857142857142855,False,False
+lightgbm_tuned | permutation,xgboost_tuned | gain,between models/methods,1,0.3342314791620244,0.3342314791620244,1.0,0.6,0.5,0.3333333333333333,False,False
+lightgbm_tuned | permutation,xgboost_tuned | permutation,between models/methods,1,0.24442402633539317,0.24442402633539317,1.0,0.6,0.7,0.5384615384615384,False,False
+lightgbm_tuned | permutation,xgboost_tuned | shap,between models/methods,1,0.2364845371429418,0.2364845371429418,1.0,0.6,0.5,0.3333333333333333,False,False
+lightgbm_tuned | shap,logreg | permutation,between models/methods,1,0.7293233082706766,0.7293233082706766,1.0,0.8,0.8,0.6666666666666666,False,True
+lightgbm_tuned | shap,xgboost_tuned | gain,between models/methods,1,0.8766917293233082,0.8766917293233082,1.0,1.0,0.9,0.8181818181818182,True,True
+lightgbm_tuned | shap,xgboost_tuned | permutation,between models/methods,1,0.6356862350732518,0.6356862350732518,1.0,1.0,0.6,0.42857142857142855,False,False
+lightgbm_tuned | shap,xgboost_tuned | shap,between models/methods,1,0.8090225563909773,0.8090225563909773,1.0,1.0,0.9,0.8181818181818182,True,True
+logreg | permutation,xgboost_tuned | gain,between models/methods,1,0.6150375939849623,0.6150375939849623,1.0,0.8,0.8,0.6666666666666666,False,True
+logreg | permutation,xgboost_tuned | permutation,between models/methods,1,0.6714338717644128,0.6714338717644128,1.0,0.8,0.7,0.5384615384615384,False,False
+logreg | permutation,xgboost_tuned | shap,between models/methods,1,0.5744360902255639,0.5744360902255639,1.0,0.8,0.8,0.6666666666666666,False,True
+xgboost_tuned | gain,xgboost_tuned | permutation,between models/methods,1,0.5758477997423957,0.5758477997423957,1.0,1.0,0.7,0.5384615384615384,False,False
+xgboost_tuned | gain,xgboost_tuned | shap,between models/methods,1,0.9233082706766916,0.9233082706766916,1.0,1.0,1.0,1.0,True,True
+xgboost_tuned | permutation,xgboost_tuned | shap,between models/methods,1,0.5898360054041544,0.5898360054041544,1.0,1.0,0.7,0.5384615384615384,False,False

@@ -1,0 +1,29 @@
+variable,test,statistic,p_value,detail
+irrigation_status,chi2 / Cramer's V,1.0,0.0,"{'Adverse': {'Off': 3361, 'On': 0}, 'Dry_Stress': {'Off': 0, 'On': 3557}, 'Heat_Stress': {'Off': 605, 'On': 0}, 'High_Humidity': {'Off': 1094, 'On': 0}, 'Optimal': {'Off': 6383, 'On': 0}}"
+sensor_status,chi2 / Cramer's V,0.0193,0.18984347107537053,"{'Adverse': {'Active': 2950, 'Low_Battery': 257, 'Weak_Signal': 154}, 'Dry_Stress': {'Active': 3112, 'Low_Battery': 263, 'Weak_Signal': 182}, 'Heat_Stress': {'Active': 525, 'Low_Battery': 37, 'Weak_Signal': 43}, 'High_Humidity': {'Active': 972, 'Low_Battery': 74, 'Weak_Signal': 48}, 'Optimal': {'Active': 5634, 'Low_Battery': 440, 'Weak_Signal': 309}}"
+crop_type,chi2 / Cramer's V,0.0166,0.4218926693061178,"{'Adverse': {'Cotton': 680, 'Maize': 647, 'Rice': 671, 'Tomato': 675, 'Wheat': 688}, 'Dry_Stress': {'Cotton': 749, 'Maize': 712, 'Rice': 673, 'Tomato': 703, 'Wheat': 720}, 'Heat_Stress': {'Cotton': 105, 'Maize': 122, 'Rice': 126, 'Tomato': 132, 'Wheat': 120}, 'High_Humidity': {'Cotton': 217, 'Maize': 217, 'Rice': 240, 'Tomato': 212, 'Wheat': 208}, 'Optimal': {'Cotton': 1341, 'Maize': 1276, 'Rice': 1241, 'Tomato': 1324, 'Wheat': 1201}}"
+growth_stage,chi2 / Cramer's V,0.0211,0.04343154392688282,"{'Adverse': {'Flowering': 681, 'Fruiting': 657, 'Maturity': 636, 'Seedling': 697, 'Vegetative': 690}, 'Dry_Stress': {'Flowering': 705, 'Fruiting': 707, 'Maturity': 737, 'Seedling': 662, 'Vegetative': 746}, 'Heat_Stress': {'Flowering': 131, 'Fruiting': 92, 'Maturity': 144, 'Seedling': 108, 'Vegetative': 130}, 'High_Humidity': {'Flowering': 204, 'Fruiting': 209, 'Maturity': 240, 'Seedling': 221, 'Vegetative': 220}, 'Optimal': {'Flowering': 1248, 'Fruiting': 1315, 'Maturity': 1263, 'Seedling': 1270, 'Vegetative': 1287}}"
+field_zone,chi2 / Cramer's V,0.016,0.49184619773754434,"{'Adverse': {'Zone_A': 707, 'Zone_B': 674, 'Zone_C': 636, 'Zone_D': 674, 'Zone_E': 670}, 'Dry_Stress': {'Zone_A': 685, 'Zone_B': 761, 'Zone_C': 691, 'Zone_D': 720, 'Zone_E': 700}, 'Heat_Stress': {'Zone_A': 121, 'Zone_B': 133, 'Zone_C': 124, 'Zone_D': 118, 'Zone_E': 109}, 'High_Humidity': {'Zone_A': 213, 'Zone_B': 222, 'Zone_C': 192, 'Zone_D': 236, 'Zone_E': 231}, 'Optimal': {'Zone_A': 1233, 'Zone_B': 1265, 'Zone_C': 1281, 'Zone_D': 1301, 'Zone_E': 1303}}"
+air_temperature_c,single-feature tree balanced_accuracy (5-fold),0.5048,,
+relative_humidity_pct,single-feature tree balanced_accuracy (5-fold),0.4783,,
+soil_temperature_c,single-feature tree balanced_accuracy (5-fold),0.3569,,
+soil_moisture_pct,single-feature tree balanced_accuracy (5-fold),0.4416,,
+soil_ph,single-feature tree balanced_accuracy (5-fold),0.2003,,
+soil_ec_ds_m,single-feature tree balanced_accuracy (5-fold),0.1992,,
+nitrogen_mg_kg,single-feature tree balanced_accuracy (5-fold),0.1998,,
+phosphorus_mg_kg,single-feature tree balanced_accuracy (5-fold),0.1994,,
+potassium_mg_kg,single-feature tree balanced_accuracy (5-fold),0.2005,,
+atmospheric_pressure_hpa,single-feature tree balanced_accuracy (5-fold),0.1998,,
+solar_radiation_w_m2,single-feature tree balanced_accuracy (5-fold),0.2338,,
+light_intensity_lux,single-feature tree balanced_accuracy (5-fold),0.2362,,
+wind_speed_m_s,single-feature tree balanced_accuracy (5-fold),0.1999,,
+wind_direction_deg,single-feature tree balanced_accuracy (5-fold),0.2003,,
+rainfall_mm,single-feature tree balanced_accuracy (5-fold),0.2,,
+leaf_wetness_pct,single-feature tree balanced_accuracy (5-fold),0.2389,,
+co2_ppm,single-feature tree balanced_accuracy (5-fold),0.1996,,
+evapotranspiration_mm,single-feature tree balanced_accuracy (5-fold),0.3685,,
+irrigation_amount_l,single-feature tree balanced_accuracy (5-fold),0.4,,
+water_flow_rate_l_min,single-feature tree balanced_accuracy (5-fold),0.4,,
+battery_level_pct,single-feature tree balanced_accuracy (5-fold),0.2003,,
+signal_strength_dbm,single-feature tree balanced_accuracy (5-fold),0.2004,,
+irrigation_status,single-feature tree balanced_accuracy (5-fold),0.4,,

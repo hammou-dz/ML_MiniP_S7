@@ -1,0 +1,6 @@
+rule,n_rows_assigned,agreement_all_rows,n_disagreements
+1. soil_moisture <= 35 -> Dry_Stress,3557,0.9998,3
+2. else air_temperature > 34 -> Heat_Stress,604,0.9998,3
+3. else humidity > 85 -> High_Humidity,1093,0.9998,3
+4. else temp >= 32 or temp <= 20 or humidity >= 80 or humidity < 45 or soil_moisture > 70 -> Adverse,3364,0.9998,3
+5. else -> Optimal,6382,0.9998,3

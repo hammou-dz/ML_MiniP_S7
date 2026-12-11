@@ -1,0 +1,8 @@
+model_a,model_b,a_right_b_wrong,a_wrong_b_right,p_value,test_used
+xgboost_tuned,lightgbm_tuned,0,0,1.0,mcnemar_exact
+xgboost_tuned,logreg,583,0,6.317460331175305e-176,mcnemar_exact
+lightgbm_tuned,logreg,583,0,6.317460331175305e-176,mcnemar_exact
+xgboost_tuned,decision_tree,0,0,1.0,mcnemar_exact
+lightgbm_tuned,decision_tree,0,0,1.0,mcnemar_exact
+xgboost_tuned,xgboost,17,0,1.52587890625e-05,mcnemar_exact
+lightgbm_tuned,lightgbm,13,0,0.000244140625,mcnemar_exact

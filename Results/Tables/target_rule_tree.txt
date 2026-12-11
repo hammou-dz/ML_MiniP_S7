@@ -1,0 +1,22 @@
+|--- soil_moisture_pct <= 35.00
+|   |--- class: Dry_Stress
+|--- soil_moisture_pct >  35.00
+|   |--- relative_humidity_pct <= 84.99
+|   |   |--- air_temperature_c <= 31.99
+|   |   |   |--- relative_humidity_pct <= 79.99
+|   |   |   |   |--- class: Optimal
+|   |   |   |--- relative_humidity_pct >  79.99
+|   |   |   |   |--- class: Adverse
+|   |   |--- air_temperature_c >  31.99
+|   |   |   |--- air_temperature_c <= 34.00
+|   |   |   |   |--- class: Adverse
+|   |   |   |--- air_temperature_c >  34.00
+|   |   |   |   |--- class: Heat_Stress
+|   |--- relative_humidity_pct >  84.99
+|   |   |--- relative_humidity_pct <= 85.01
+|   |   |   |--- soil_moisture_pct <= 44.47
+|   |   |   |   |--- class: High_Humidity
+|   |   |   |--- soil_moisture_pct >  44.47
+|   |   |   |   |--- class: Adverse
+|   |   |--- relative_humidity_pct >  85.01
+|   |   |   |--- class: High_Humidity

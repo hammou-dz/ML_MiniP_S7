@@ -1,0 +1,7 @@
+{
+  "n_splits": 5,
+  "gap": 48,
+  "timestamp_column": "timestamp",
+  "ordering_rule": "ascending timestamp, expanding training window",
+  "dataset_version": "data_clean.csv v1.0"
+}

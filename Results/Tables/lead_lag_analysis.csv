@@ -1,0 +1,126 @@
+variable_a,variable_b,lag_steps,lag_hours,correlation,selected_lag,future_directed,interpretation
+solar_radiation_w_m2,air_temperature_c,-12,-6.0,0.003838830472180629,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-11,-5.5,0.10875227216454582,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-10,-5.0,0.21604935539177317,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-9,-4.5,0.3127282912982007,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-8,-4.0,0.4099149344338324,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-7,-3.5,0.4957139340888881,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-6,-3.0,0.5796781265212255,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-5,-2.5,0.6440196222524069,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-4,-2.0,0.7096506477217102,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-3,-1.5,0.7506685211909604,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-2,-1.0,0.7901316235464485,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,-1,-0.5,0.80469219000223,False,True,FUTURE of a vs present b - not usable as predictor
+solar_radiation_w_m2,air_temperature_c,0,0.0,0.8190123897615101,True,False,same time
+solar_radiation_w_m2,air_temperature_c,1,0.5,0.8055371961814064,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,2,1.0,0.7905515343183793,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,3,1.5,0.7496049681439727,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,4,2.0,0.7102448246087146,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,5,2.5,0.6438458310743113,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,6,3.0,0.5785979208043501,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,7,3.5,0.49575165439090874,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,8,4.0,0.41086242091893926,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,9,4.5,0.3119171088814975,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,10,5.0,0.2129376126593338,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,11,5.5,0.10833065609340632,False,False,a(t) vs b(t+k): a precedes b
+solar_radiation_w_m2,air_temperature_c,12,6.0,8.291388327218664e-05,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,-12,-6.0,-0.00039181219168358085,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-11,-5.5,-0.10005949629448786,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-10,-5.0,-0.19449238829929777,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-9,-4.5,-0.2914435469295115,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-8,-4.0,-0.3787592412767693,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-7,-3.5,-0.46298950957765017,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-6,-3.0,-0.5426914734690381,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-5,-2.5,-0.6035859028653384,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-4,-2.0,-0.6644054688443228,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-3,-1.5,-0.7037808004355753,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-2,-1.0,-0.7384941332043053,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,-1,-0.5,-0.7569137342199282,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,relative_humidity_pct,0,0.0,-0.7661822897257439,True,False,same time
+air_temperature_c,relative_humidity_pct,1,0.5,-0.7600117164007034,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,2,1.0,-0.7458169438612051,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,3,1.5,-0.7031999698838347,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,4,2.0,-0.6653091653100349,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,5,2.5,-0.6069174214401795,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,6,3.0,-0.5454135690598492,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,7,3.5,-0.4607972948378175,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,8,4.0,-0.3812858416555326,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,9,4.5,-0.29306281097922254,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,10,5.0,-0.19797779553718295,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,11,5.5,-0.10099019740026978,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,relative_humidity_pct,12,6.0,-0.002630254452940703,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,-12,-6.0,-0.00911783823689759,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-11,-5.5,-0.0021687622639694802,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-10,-5.0,0.013430647362840763,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-9,-4.5,-0.0016216700326049478,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-8,-4.0,0.0016207061202223973,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-7,-3.5,0.00105232440026524,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-6,-3.0,-0.006977030617211485,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-5,-2.5,0.0005884010538185604,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-4,-2.0,-0.0011351363819365303,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-3,-1.5,-0.0032287492427151396,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-2,-1.0,-0.01013876282292586,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,-1,-0.5,0.0035385753709319193,False,True,FUTURE of a vs present b - not usable as predictor
+rainfall_mm,soil_moisture_pct,0,0.0,0.16762118796891956,True,False,same time
+rainfall_mm,soil_moisture_pct,1,0.5,-0.002050356453693358,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,2,1.0,-0.005491707467866248,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,3,1.5,-0.0053799347054015855,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,4,2.0,-0.0028466848888618313,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,5,2.5,0.011139896960691755,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,6,3.0,0.013070790611695958,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,7,3.5,0.008936270818500975,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,8,4.0,-0.0033551431209061988,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,9,4.5,0.0004077423720843237,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,10,5.0,-0.00371348843742122,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,11,5.5,-0.018814947766542856,False,False,a(t) vs b(t+k): a precedes b
+rainfall_mm,soil_moisture_pct,12,6.0,-0.013153652807267017,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,-12,-6.0,0.0011556179083553558,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-11,-5.5,0.10658053937478146,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-10,-5.0,0.21140531172797203,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-9,-4.5,0.30973693754785264,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-8,-4.0,0.40834712351200986,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-7,-3.5,0.49414050841863216,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-6,-3.0,0.5792366912873298,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-5,-2.5,0.6486089508031333,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-4,-2.0,0.7096444774162991,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-3,-1.5,0.7489170054519672,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-2,-1.0,0.790879792997249,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,-1,-0.5,0.8065773494945382,False,True,FUTURE of a vs present b - not usable as predictor
+air_temperature_c,soil_temperature_c,0,0.0,0.961430002504869,True,False,same time
+air_temperature_c,soil_temperature_c,1,0.5,0.8063404086167684,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,2,1.0,0.7905113173795744,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,3,1.5,0.7480635513945911,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,4,2.0,0.7087137398304405,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,5,2.5,0.6461801474419917,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,6,3.0,0.5787126314418081,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,7,3.5,0.4960551286734379,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,8,4.0,0.40871458233368607,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,9,4.5,0.30709239959919504,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,10,5.0,0.20970201790227283,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,11,5.5,0.10492703983059874,False,False,a(t) vs b(t+k): a precedes b
+air_temperature_c,soil_temperature_c,12,6.0,-0.0015644911473095598,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,-12,-6.0,-0.006205829298631055,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-11,-5.5,-0.000905880827586008,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-10,-5.0,0.002265700106838067,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-9,-4.5,0.002436281347348781,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-8,-4.0,-0.00025606733691568574,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-7,-3.5,-0.0007116425555011221,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-6,-3.0,-0.00447902271248866,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-5,-2.5,-0.008440026905695555,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-4,-2.0,0.011906419319301012,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-3,-1.5,0.001250184072050261,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-2,-1.0,-0.008268924082440782,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,-1,-0.5,-0.005097514100376499,False,True,FUTURE of a vs present b - not usable as predictor
+soil_moisture_pct,target_DryStress,0,0.0,-0.7266952729056255,True,False,same time
+soil_moisture_pct,target_DryStress,1,0.5,-0.0011998255852001438,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,2,1.0,-0.002935737130758744,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,3,1.5,-0.01066176463412546,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,4,2.0,-0.0026382855662151067,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,5,2.5,-0.017036308344011486,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,6,3.0,0.0015289783244851161,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,7,3.5,0.0026860505937833607,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,8,4.0,-0.0062742650706118066,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,9,4.5,0.01047834498424817,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,10,5.0,0.005399838339735801,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,11,5.5,-0.01078643382472931,False,False,a(t) vs b(t+k): a precedes b
+soil_moisture_pct,target_DryStress,12,6.0,0.008814802552113091,False,False,a(t) vs b(t+k): a precedes b

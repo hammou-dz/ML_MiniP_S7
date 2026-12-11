@@ -1,0 +1,7 @@
+{
+  "n_splits": 5,
+  "shuffle": true,
+  "random_state": 42,
+  "method": "sklearn StratifiedKFold",
+  "purpose": "Step 11.1 reference with 5 folds, same fold count as temporal and group schemes"
+}

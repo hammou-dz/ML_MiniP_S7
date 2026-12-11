@@ -1,0 +1,11 @@
+model_id,field_zone,n,f1_macro,ci95_lower,ci95_upper,note
+lightgbm_tuned,Zone_A,2393,0.9997248429217107,0.9991625297455992,1.0,zone labels are not stable locations: exploratory only
+lightgbm_tuned,Zone_B,2501,0.9989961137832919,0.9972471274116441,1.0,zone labels are not stable locations: exploratory only
+lightgbm_tuned,Zone_C,2315,0.9988494513587497,0.9959515130032855,1.0,zone labels are not stable locations: exploratory only
+lightgbm_tuned,Zone_D,2418,0.9991456175690215,0.9982537091853283,1.0,zone labels are not stable locations: exploratory only
+lightgbm_tuned,Zone_E,2373,0.9989693223457294,0.997161899200922,1.0,zone labels are not stable locations: exploratory only
+xgboost_tuned,Zone_A,2393,0.9994494746255309,0.9985950122988734,1.0,zone labels are not stable locations: exploratory only
+xgboost_tuned,Zone_B,2501,0.999276923801754,0.9977211068733132,1.0,zone labels are not stable locations: exploratory only
+xgboost_tuned,Zone_C,2315,0.9988494513587497,0.99584688994853,1.0,zone labels are not stable locations: exploratory only
+xgboost_tuned,Zone_D,2418,0.9988613478767295,0.9976996253910214,0.9998702316031586,zone labels are not stable locations: exploratory only
+xgboost_tuned,Zone_E,2373,0.9992576482528636,0.9975992691425895,1.0,zone labels are not stable locations: exploratory only

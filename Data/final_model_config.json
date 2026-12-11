@@ -1,0 +1,46 @@
+{
+  "selection_rule": "per library, keep class weighting (CW) only if it beats C1 on the 10x3 development CV; the overall final model is the best library on that CV",
+  "tuning": {
+    "method": "RandomizedSearchCV",
+    "n_iter": 30,
+    "scoring": "f1_macro",
+    "cv": "splits_stratified_5fold.json (development set)",
+    "random_state": 42
+  },
+  "models": {
+    "xgboost": {
+      "params": {
+        "colsample_bytree": 0.9579309401710595,
+        "learning_rate": 0.0764136186923332,
+        "max_bin": 4095,
+        "max_depth": 9,
+        "min_child_weight": 10,
+        "n_estimators": 511,
+        "reg_alpha": 0.0006080390190296605,
+        "reg_lambda": 0.0015167330688076208,
+        "subsample": 0.7301321323053057
+      },
+      "class_weight": null,
+      "cv_f1_macro_C1": 0.99913,
+      "cv_f1_macro_CW": 0.99888
+    },
+    "lightgbm": {
+      "params": {
+        "colsample_bytree": 0.7216968971838151,
+        "learning_rate": 0.05958389350068958,
+        "max_bin": 4095,
+        "min_child_samples": 5,
+        "n_estimators": 524,
+        "num_leaves": 66,
+        "reg_alpha": 0.003975977214318099,
+        "reg_lambda": 0.0015369603110608836,
+        "subsample": 0.9895022075365837,
+        "subsample_freq": 0
+      },
+      "class_weight": "balanced",
+      "cv_f1_macro_C1": 0.99885,
+      "cv_f1_macro_CW": 0.99899
+    }
+  },
+  "best_model": "xgboost"
+}

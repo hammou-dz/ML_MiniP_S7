@@ -1,0 +1,10 @@
+column_or_row_rule,action,reason,evidence,fixed_or_learned
+row,keep all rows,"no missing values, no duplicated rows, no duplicated timestamps, 0 physically impossible values",data_quality_report.csv,fixed
+column,add row_id = original row index (0..N-1),traceability across all files,-,fixed
+irrigation_status,remove from predictors (LEAKAGE),"irrigation is switched On exactly for Dry_Stress rows; it is a consequence of the target, not a cause available before the label",leakage_check.csv (crosstab),fixed
+irrigation_amount_l,remove from predictors (LEAKAGE),non-zero only when irrigation is On -> encodes Dry_Stress,leakage_check.csv,fixed
+water_flow_rate_l_min,remove from predictors (LEAKAGE),non-zero only when irrigation is On -> encodes Dry_Stress,leakage_check.csv,fixed
+"sensor_node_id, field_zone, latitude, longitude",move to data_metadata.csv,spatial identifiers are audit metadata; used only for GroupKFold diagnostics,spatial_diagnostics.csv,fixed
+"battery_level_pct, signal_strength_dbm, sensor_status",remove from predictors,"device-health variables describe the IoT node, not the field condition",leakage_check.csv (near-chance single-feature score),fixed
+numeric outliers,"keep (no removal, no clipping)",all values within physical limits; extremes may be genuine drought/heat events. Clipping is tested inside CV as configuration C4 (thresholds learned on train folds),Exploratory_Data.csv,learned-in-CV
+"crop_type, growth_stage",keep raw; one-hot encoded inside the pipeline,low cardinality (5 levels),Exploratory_Data.csv,learned-in-CV

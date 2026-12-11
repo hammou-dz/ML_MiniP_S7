@@ -1,0 +1,7 @@
+{
+  "group_definition": "sensor_node_id",
+  "n_splits": 5,
+  "grouping_column": "sensor_node_id",
+  "caveat": "labels are not stable physical locations - see spatial_group_decision.md",
+  "dataset_version": "data_clean.csv v1.0"
+}

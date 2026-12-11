@@ -1,0 +1,24 @@
+{
+  "script": "Source_Code/temporal_features.py",
+  "features": {
+    "hour_sin, hour_cos": "sin/cos(2*pi*hour/24) of the row's own timestamp (daily cycle)",
+    "doy_sin, doy_cos": "sin/cos(2*pi*day_of_year/366) of the row's own timestamp (season)",
+    "<var>_lag1": "value of <var> at the previous observation (t-30 min)",
+    "<var>_diff1": "<var>(t) - <var>(t-1)",
+    "<var>_roll6_mean": "mean of the 6 previous observations (3 h), current row excluded"
+  },
+  "source_columns": [
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_moisture_pct",
+    "solar_radiation_w_m2",
+    "leaf_wetness_pct"
+  ],
+  "lag_direction": "past only (shift(1)); no future value and no target value is used",
+  "grouping": "global chronological series; not per sensor (sensor IDs are not stable locations and each one reports only every ~15 h)",
+  "boundary_handling": "first row: lag/diff = NaN; rolling mean uses min_periods=1",
+  "availability_assumption": "real-time prediction: at time t the previous 30-min readings are known",
+  "justification": "ACF lag-1 = 0.84 (air temperature) and clear daily cycle in Exploratory_temporal.csv",
+  "n_rows": 15000,
+  "n_features": 19
+}

@@ -1,0 +1,14 @@
+check,value
+n_timestamps,15000
+t_min,2024-01-01 00:00:00
+t_max,2024-11-08 11:30:00
+duplicated_timestamps,0
+chronologically_sorted_in_raw_file,True
+interval_median_sec,1800.0
+interval_std_sec,0.0
+interval_min_sec,1800.0
+interval_max_sec,1800.0
+expected_30min_slots,15000
+missing_30min_slots,0
+pct_missing_slots,0.0
+regular_30min_grid,True

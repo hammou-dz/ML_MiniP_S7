@@ -1,0 +1,78 @@
+{
+  "source_file": "precision_agriculture_dataset.csv",
+  "source": "Kaggle - colabsss/precision-agriculture-monitoring-dataset",
+  "source_sha256": "f7129d10677bdce18b177529f482f497e1f37732800eb32ab2415083528beba2",
+  "n_rows_raw": 15000,
+  "n_rows_clean": 15000,
+  "columns_clean": [
+    "row_id",
+    "timestamp",
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm",
+    "crop_type",
+    "growth_stage",
+    "environmental_condition"
+  ],
+  "target": "environmental_condition",
+  "predictors_numeric": [
+    "air_temperature_c",
+    "relative_humidity_pct",
+    "soil_temperature_c",
+    "soil_moisture_pct",
+    "soil_ph",
+    "soil_ec_ds_m",
+    "nitrogen_mg_kg",
+    "phosphorus_mg_kg",
+    "potassium_mg_kg",
+    "atmospheric_pressure_hpa",
+    "solar_radiation_w_m2",
+    "light_intensity_lux",
+    "wind_speed_m_s",
+    "wind_direction_deg",
+    "rainfall_mm",
+    "leaf_wetness_pct",
+    "co2_ppm",
+    "evapotranspiration_mm"
+  ],
+  "predictors_categorical": [
+    "crop_type",
+    "growth_stage"
+  ],
+  "removed_leakage": [
+    "irrigation_status",
+    "irrigation_amount_l",
+    "water_flow_rate_l_min"
+  ],
+  "removed_device": [
+    "battery_level_pct",
+    "signal_strength_dbm",
+    "sensor_status"
+  ],
+  "metadata_only": [
+    "sensor_node_id",
+    "field_zone",
+    "latitude",
+    "longitude"
+  ],
+  "row_id_definition": "0-based index of the row in the original CSV file",
+  "timestamp_frequency": "30 min (one observation per timestamp, see Exploratory_temporal.csv)",
+  "script": "Source_Code/01_clean_eda.py",
+  "script_version": "1.0",
+  "random_state": 42
+}
