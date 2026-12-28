@@ -1,6 +1,6 @@
 # Precision Agriculture Monitoring – Binôme 9-10: Boosting (XGBoost / LightGBM)
 
-**Team:** HAMADI Imededdine & HOUACHE Hammou (G2) – ENSTA, Master 1, Machine Learning mini-project, 2026-2027
+**Team:** HAMADI Imededdine & HOUACHE Hammou (G2) – ENSTA, Machine Learning mini-project, 2026-2027
 
 **Task:** supervised multi-class classification of `environmental_condition`
 (Optimal, Dry_Stress, Adverse, High_Humidity, Heat_Stress) from IoT soil and weather sensors.
