@@ -9,19 +9,8 @@
 `Data/raw/precision_agriculture_dataset.csv` (15,000 rows, 32 columns, one reading every 30 min, 2024-01-01 → 2024-11-08).
 The raw file is never modified (SHA-256 in `Data/dataset_manifest.json`). Target column: `environmental_condition`.
 
-**Status:** Part 1 (Steps 1-11) and the final part (Steps A-E) are complete. See `RESULTS_SUMMARY.md` for the
-plain-language results, `Report/B09-10_Report.pdf` for the technical report, and
-`Learning_Guide/B09-10_Learning_Guide_EN_AR.pdf` for the bilingual (English/Arabic) explanation of everything.
-
-## Where to start (for both of us)
-
-1. `Learning_Guide/B09-10_Learning_Guide_EN_AR.pdf`: read it first. It explains every concept and every step, paragraph by paragraph in English then Arabic, with the questions the teacher may ask.
-2. `Web/index.html`: open it in a browser for a visual overview and the quiz.
-3. `Presentation/B09-10_Boosting_Presentation.pptx` with `Presentation/PRESENTER_GUIDE.md`: the oral of 15 December (what to say on each slide, who says what, likely questions).
-4. `Report/B09-10_Report.pdf`: the technical report (Part 1 + final part A-E).
-5. `RESULTS_SUMMARY.md`: all the numbers on two pages.
-
-Before the oral, run at least one script yourself (for example `.venv\Scripts\python Source_Code\run_all.py 06`) and open its output tables, so you can show the code working if asked.
+**Status:** Part 1 (Steps 1-11) and the final part (Steps A-E) are complete. See
+`Report/B09-10_Report.pdf` for the technical report and `Presentation/` for the slides.
 
 ## Installation
 
@@ -38,7 +27,6 @@ py -3.14 -m venv .venv
 ```powershell
 .venv\Scripts\python Source_Code\run_all.py          # all steps in order (about 2 hours on a laptop)
 .venv\Scripts\python Source_Code\run_all.py 08 09    # only some steps, by number prefix
-.venv\Scripts\python Source_Code\build_documents.py  # rebuild the report and the learning guide PDFs
 ```
 
 `run_all.py` runs the scripts below in this order, logs the console output to `Results/run_log.txt` and the start/end
@@ -69,17 +57,14 @@ Shared modules: `config.py` (paths, seed, column lists), `common.py` (leak-free 
 
 | Path | Content |
 |---|---|
-| `Report/` | `B09-10_Report.pdf` (technical report, English, 15 sections) and its HTML source |
-| `Presentation/` | Slides (`.pptx` + `.pdf`), `PRESENTER_GUIDE.md` (what to say on each slide), `build_slides.js` |
-| `Learning_Guide/` | `B09-10_Learning_Guide_EN_AR.pdf`: every concept and step explained in English, then Arabic |
+| `Report/` | `B09-10_Report.pdf` (technical report, English, 15 sections) |
+| `Presentation/` | Slides (`.pptx` + `.pdf`) |
 | `Source_Code/` | All scripts listed above |
-| `Data/raw/` | Original Kaggle file (CSV and zip) |
+| `Data/raw/` | Original Kaggle file (CSV) |
 | `Data/` | Clean data, metadata, cleaning decisions, manifest, temporal features and manifest, split indices, all `splits_*.csv/json`, CV configurations, `final_model_config.json` |
 | `Results/B09-10/` | The 7 standardized files: `Exploratory_Data.csv`, `Exploratory_temporal.csv`, `results.csv`, `hyperparameters.csv`, `feature_importance.csv`, `comparisons.csv`, `experiments.csv` |
 | `Results/Tables/` | Every other table (EDA, folds, predictions, ablation, tuning, test, robustness, statistics, explanations) |
 | `Results/Figures/` | Every figure |
-| `Web/index.html` | Interactive project overview with a 26-question quiz (open in a browser) |
-| `Course_Documents/` | The instructor's PDF documents |
 
 ## Key decisions
 
@@ -92,12 +77,3 @@ Shared modules: `config.py` (paths, seed, column lists), `common.py` (leak-free 
 - **Leakage prevention:** all learned steps (imputer, winsorizer, scaler, one-hot encoder) live inside a scikit-learn `Pipeline` that is fitted on each training fold.
 - **Tuning** is done on the development set only; the final configuration is frozen in `Data/final_model_config.json` before the test set is opened.
 - **Statistics** follow section 8 of the assignment (repetition level first). Binôme 15 recomputes the class-wide aggregates; ours are for our own report.
-
-## Git
-
-This folder is a local Git repository. Nothing has been pushed. To publish it to the course repository:
-
-```powershell
-git remote add origin <url given by the teacher>
-git push -u origin main
-```
